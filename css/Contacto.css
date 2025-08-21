@@ -87,7 +87,7 @@ main{
 }
 
 form{
-    max-width: ;
+    max-width: 500px;
     width: auto;
     display: flex;
     flex-direction: column;
