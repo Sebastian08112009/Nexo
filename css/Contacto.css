@@ -1,0 +1,248 @@
+/* ====== 1. ESTILOS GENERALES ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ====== 2. HEADER Y NAVEGACIÓN ====== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    padding: 1.5em 2em;
+}
+
+nav.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 1em;
+}
+
+nav.menu img.logo {
+    height: 4em;
+    width: auto;
+    cursor: pointer;
+    border-radius: 50%;
+    display: block;
+}
+
+nav.menu h1.Nexo {
+    margin: 0;
+    font-size: 2.2rem;
+    color: #eee;
+    font-weight: bold;
+    text-align: left;
+}
+
+nav.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5em;
+    margin-left: auto;
+    margin-right: 1em;
+}
+
+nav.menu ul li {
+    margin: 0;
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    box-shadow: 0px 0.3em 1em #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+nav.menu ul li:hover {
+    transform: translateY(-0.3em);
+    box-shadow: 0 1em 2em #eee9;
+}
+
+nav.menu ul li:active {
+    transform: translateY(0.15em);
+    box-shadow: 0 0.25em 1em #eee9;
+}
+
+nav.menu ul li a {
+    color: #fff;
+    font-size: 1.125rem;
+    text-decoration: none;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: black;
+    color: #fff;
+}
+
+form{
+    max-width: ;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    background-color: #222;
+    border-radius: 10px;
+    box-shadow: 0px 0.3em 1em #eee9;
+    font-family: sans-serif;
+    margin: 2em 0;
+    padding: 0 2em;
+}
+
+input{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5em;
+}
+
+form h2 {
+    color: #fff;
+    font-size: 2rem;
+    margin-top: 1em;
+    margin-bottom: 0;
+}
+
+form div.form_input{
+    width: 100%;
+    background: #000;
+}
+
+/* ====== 6. FOOTER ====== */
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 40px 0 20px;
+    position: relative;
+}
+
+footer div.footer h2 {
+    font-size: 3.3rem;
+    margin: 0;
+    color: #fff;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+    color: #fff;
+}
+
+/* estilos para los links del footer */
+
+.footer-links{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto 30px auto;
+}
+
+.footer-links ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links ul li{
+    margin: 0;
+    padding: 5px 10px;
+    border: 1px solid black;
+    box-shadow: 0px 5px 15px #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 5px;
+}
+
+.footer-links ul li:hover{
+    transform: translatey(-5px);
+    box-shadow: 0 10px 20px #eee9;
+}
+
+.footer-links ul li:active{
+    transform: translatey(2px);
+    box-shadow: 0 3px 10px #eee9;
+}
+
+.footer-links ul li a{
+    display: flex;
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+/* Centrado y estilo para footer-redes */
+.footer-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5em;
+    margin: 1.5em auto 0 auto;
+    border-radius: 10px;
+    padding: 0.7em 1em;
+    background-color: #4445;
+    width: fit-content;
+    box-sizing: border-box;
+    margin-bottom: 1.5em;
+}
+
+
+
+.footer-redes a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.footer-redes a:hover {
+    transform: scale(1.15) rotate(-5deg);
+    filter: brightness(1.3) drop-shadow(0 0 8px #eee9);
+}
+
+/* 🔹 Estilos Responsivos para Tablets */
+@media (max-width: 1024px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 10px;
+    }
+}
+
+/* 🔹 Estilos Responsivos para Celulares */
+@media (max-width: 600px) {
+    #titulo-inicio h1 {
+        font-size: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    main {
+        grid-template-columns: 1fr; /* Solo una columna en móviles */
+    }
+}

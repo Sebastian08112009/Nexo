@@ -1,0 +1,268 @@
+/* ====== 1. ESTILOS GENERALES ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ====== 2. HEADER Y NAVEGACIÓN ====== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    padding: 1.5em 2em;
+}
+
+nav.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 1em;
+}
+
+nav.menu img.logo {
+    height: 4em;
+    width: auto;
+    cursor: pointer;
+    border-radius: 50%;
+    display: block;
+}
+
+nav.menu h1.Nexo {
+    margin: 0;
+    font-size: 2.2rem;
+    color: #eee;
+    font-weight: bold;
+    text-align: left;
+}
+
+nav.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5em;
+    margin-left: auto;
+    margin-right: 1em;
+}
+
+nav.menu ul li {
+    margin: 0;
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    box-shadow: 0px 0.3em 1em #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+nav.menu ul li:hover {
+    transform: translateY(-0.3em);
+    box-shadow: 0 1em 2em #eee9;
+}
+
+nav.menu ul li:active {
+    transform: translateY(0.15em);
+    box-shadow: 0 0.25em 1em #eee9;
+}
+
+nav.menu ul li a {
+    color: #fff;
+    font-size: 1.125rem;
+    text-decoration: none;
+}
+
+section {
+    padding: 10px 40px 30px 40px;
+    background-color: #000;
+}
+
+section div.titulo{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    flex-direction: column;
+    margin: 10px 10px 20px;
+}
+
+section div.titulo h2{
+    color: #fff;
+    font-size: 3rem;
+    margin: 0;
+}
+
+main{
+    display: flex;
+    align-items: flex-start; /* Alinea los productos al inicio */
+    justify-content: space-between; /* Centra los productos en la página */
+    flex-wrap: wrap; /* Permite que los productos se ajusten en varias líneas */
+    background: #000;
+    gap: 32px; /* Espacio entre productos */
+}
+
+/* ====== 3. PRODUCTOS ====== */
+
+main div.producto {
+    display: flex;
+    flex-direction: column;
+    width: 400px;      /* Ancho fijo para que el gap funcione bien */
+    max-width: 100%; 
+    height: auto;
+    margin: 0;         /* Elimina márgenes si los tienes */
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background: #111;
+}
+
+main div.producto:hover{
+    transform: translatey(-5px);
+    box-shadow: 0 10px 20px #eee9;
+}
+
+main div.producto:active{
+    transform: translatey(2px);
+    box-shadow: 0 3px 10px #eee9;
+}
+
+main div.producto img{
+    display: block;
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+main div.producto h2 {
+    width: 90%; /* Ajusta el ancho según tus necesidades */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block; /* Asegura que sea un bloque */
+    margin: 10px 0; /* Espacio arriba y abajo */
+    padding: 0 8px; /* Espacio a los lados */
+    color: orange;
+}
+
+
+main div.producto p {
+    overflow: hidden;            /* Oculta el texto que se sale */
+    text-overflow: ellipsis;    /* Agrega puntos suspensivos al final */
+    white-space: nowrap;         /* Evita que el texto se divida en varias líneas */
+    display: block;              /* Asegura que sea un bloque */
+    width: 90%;
+    margin: 10px 0;
+    padding: 0 8px;              /* Espacio a los lados */
+    text-align: left;
+    color: #fff;
+}
+
+main div.producto p.precio_producto {
+    display: block;
+    color: orangered;
+    margin: 20px 0; /* Espacio arriba y abajo */
+    padding: 0 8px; /* Espacio a los lados */
+    font-size: 1.2rem;
+    text-align: left;
+}
+
+/* footer */
+
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 0 20px;
+    position: relative;
+}
+
+footer div.footer h2 {
+    font-size: 3.3rem;
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #fff;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+/* estilos para los links del footer */
+
+.footer-links{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto 30px auto;
+}
+
+.footer-links ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links ul li{
+    margin: 0;
+    padding: 5px 10px;
+    border: 1px solid #000;
+    box-shadow: 0px 5px 15px #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 5px;
+}
+
+.footer-links ul li:hover{
+    transform: translatey(-5px);
+    box-shadow: 0 10px 20px #eee9;
+}
+
+.footer-links ul li:active{
+    transform: translatey(2px);
+    box-shadow: 0 3px 10px #eee9;
+}
+
+.footer-links ul li a{
+    display: flex;
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* Centrado y estilo para footer-redes */
+.footer-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5em;
+    margin: 1.5em auto 0 auto;
+    border-radius: 10px;
+    padding: 0.7em 1em;
+    background-color: #4445;
+    width: fit-content;
+    box-sizing: border-box;
+    margin-bottom: 1.5em;
+}
+
+
+
+.footer-redes a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.footer-redes a:hover {
+    transform: scale(1.15) rotate(-5deg);
+    filter: brightness(1.3) drop-shadow(0 0 8px #eee9);
+}

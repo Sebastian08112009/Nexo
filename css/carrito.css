@@ -1,0 +1,78 @@
+/* ====== 1. ESTILOS GENERALES ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ====== 2. HEADER Y NAVEGACIÓN ====== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    padding: 1.5em 2em;
+}
+
+nav.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 1em;
+}
+
+nav.menu img.logo {
+    height: 4em;
+    width: auto;
+    cursor: pointer;
+    border-radius: 50%;
+    display: block;
+}
+
+nav.menu h1.Nexo {
+    margin: 0;
+    font-size: 2.2rem;
+    color: #eee;
+    font-weight: bold;
+    text-align: left;
+}
+
+nav.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5em;
+    margin-left: auto;
+    margin-right: 1em;
+}
+
+nav.menu ul li {
+    margin: 0;
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    box-shadow: 0px 0.3em 1em #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+nav.menu ul li:hover {
+    transform: translateY(-0.3em);
+    box-shadow: 0 1em 2em #eee9;
+}
+
+nav.menu ul li:active {
+    transform: translateY(0.15em);
+    box-shadow: 0 0.25em 1em #eee9;
+}
+
+nav.menu ul li a {
+    color: #fff;
+    font-size: 1.125rem;
+    text-decoration: none;
+}

@@ -1,0 +1,448 @@
+/* ====== 1. ESTILOS GENERALES ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+/* ====== 2. HEADER Y NAVEGACIÓN ====== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    padding: 1.5em 2em;
+}
+
+nav.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 1em;
+}
+
+nav.menu img.logo {
+    height: 4em;
+    width: auto;
+    cursor: pointer;
+    border-radius: 50%;
+    display: block;
+}
+
+nav.menu h1.Nexo {
+    margin: 0;
+    font-size: 2.2rem;
+    color: #eee;
+    font-weight: bold;
+    text-align: left;
+}
+
+nav.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5em;
+    margin-left: auto;
+    margin-right: 1em;
+}
+
+nav.menu ul li {
+    margin: 0;
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    box-shadow: 0px 0.3em 1em #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+nav.menu ul li:hover {
+    transform: translateY(-0.3em);
+    box-shadow: 0 1em 2em #eee9;
+}
+
+nav.menu ul li:active {
+    transform: translateY(0.15em);
+    box-shadow: 0 0.25em 1em #eee9;
+}
+
+nav.menu ul li a {
+    color: #fff;
+    font-size: 1.125rem;
+    text-decoration: none;
+}
+
+/* ====== 3. BANNER ====== */
+section.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: black;
+    padding: 0 0 2em 0;
+}
+
+section div.container {
+    width: 100%;
+    height: 40em;
+    text-align: center;
+    background: url('/img/arduino_R3.jpg') center / cover fixed;
+}
+
+section div div.opaco {
+    width: 100%;
+    height: 100%;
+    background: #0005;
+    align-content: center;
+}
+
+section.banner div.contenedor_de_texto {
+    width: 15em;
+    height: auto;
+    margin-left: 5em;
+}
+
+section.banner .opaco .contenedor_de_texto .subtitulo1,
+section.banner .opaco .contenedor_de_texto .subtitulo2 {
+    font-size: 2em;
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #fff; /* el primer valor es el desplazamiento horizontal, el segundo vertical y el tercero el desenfoque */
+    margin: 1em 0;
+}
+
+/* ====== 4. SECCIÓN PRODUCTOS ====== */
+main.sección_productos {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    background-color: #000;
+    padding: 2em;
+    text-align: center;
+}
+
+div.subtitulo_productos h2 {
+    font-size: 2.5rem;
+    display: flex;
+    color: white;
+    text-align: center;
+    margin: 1em 0.5em;
+}
+
+div div.productos,
+.productos {
+    height: 30em;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    gap: 1em;
+    overflow-x: auto;
+    padding: 1em 1em;
+}
+
+div div.productos, .productos::-webkit-scrollbar{
+    background: #000;
+}
+
+div div.productos, .productos::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+div div.productos, .productos::-webkit-scrollbar-thumb:hover {
+    background: #666;
+}
+
+.productos div {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 25em;
+    border-radius: 10px;
+    margin: 1em;
+    padding-bottom: 1em;
+    text-align: center;
+    background-color: #000;
+    box-shadow: 0px 0.3em 1em #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 1px solid black;
+}
+
+.productos div:hover {
+    transform: translateY(-0.3em);
+    box-shadow: 0 1em 2em #eee9;
+}
+
+.productos div:active {
+    transform: translateY(0.15em);
+    box-shadow: 0 0.25em 1em #eee9;
+}
+
+.productos div img {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px 8px 0 0;
+}
+
+.productos div h2 {
+    font-size: 1.3rem;
+    margin: 1em 0;
+    color: white;
+}
+
+.productos div p {
+    font-size: 1rem;
+    margin: 1em 0;
+}
+
+.sección_productos p {
+    font-size: 2rem;
+    margin: 0;
+    color: #fff;
+    text-align: center;
+}
+
+/* ====== 5. FLECHAS (si usas para productos) ====== */
+.flecha {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    font-size: 2rem;
+    padding: 0.7em;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 8px;
+}
+
+.flecha.izquierda {
+    position: absolute;
+    left: 0;
+}
+
+.flecha.derecha {
+    position: absolute;
+    right: 0;
+}
+
+/* ====== 6. FOOTER ====== */
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 2.5em 0 1.5em;
+    position: relative;
+}
+
+footer div.footer h2.titulo_footer {
+    font-size: 3rem;
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #fff;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+    color: #fff;
+}
+
+/* estilos para los links del footer */
+.footer-links {
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+    align-items: center;
+    margin: 2em auto;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1.5em;
+}
+
+.footer-links ul li {
+    margin: 0;
+    padding: 0.5em 1em;
+    border: 1px solid black;
+    box-shadow: 0px 0.3em 1em #eee9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 5px;
+}
+
+.footer-links ul li:hover {
+    transform: translateY(-0.3em);
+    box-shadow: 0 1em 2em #eee9;
+}
+
+.footer-links ul li:active {
+    transform: translateY(0.15em);
+    box-shadow: 0 0.25em 1em #eee9;
+}
+
+.footer-links ul li a {
+    display: flex;
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+/* Centrado y estilo para footer-redes */
+.footer-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5em;
+    margin: 1.5em auto 0 auto;
+    border-radius: 10px;
+    padding: 0.7em 1em;
+    background-color: #4445;
+    width: fit-content;
+    box-sizing: border-box;
+    margin-bottom: 1.5em;
+}
+
+.footer-redes a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.footer-redes a:hover {
+    transform: scale(1.15) rotate(-5deg);
+    filter: brightness(1.3) drop-shadow(0 0 8px #eee9);
+}
+
+/* =========================
+   MEDIA QUERIES RESPONSIVAS
+   ========================= */
+
+/* Pantallas grandes */
+@media (min-width: 1600px) {
+    .productos div {
+        max-width: 25em;
+    }
+    .banner .opaco .contenedor_de_texto h2 {
+        font-size: 3rem;
+    }
+}
+
+/* Tablets grandes (hasta 1200px) */
+@media (max-width: 1200px) {
+    main,
+    .productos {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .productos div {
+        max-width: 16em;
+        width: 90vw;
+    }
+    .banner .opaco .contenedor_de_texto h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Tablets medianas (hasta 900px) */
+@media (max-width: 900px) {
+    header,
+    nav.menu {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    nav.menu ul {
+        flex-direction: column;
+        gap: 1em;
+        margin-left: 0;
+    }
+    .productos div {
+        max-width: 13em;
+        width: 90vw;
+    }
+    .banner .opaco .contenedor_de_texto h2 {
+        font-size: 1.5rem;
+    }
+    .footer-links ul {
+        flex-direction: column;
+        gap: 1em;
+    }
+}
+
+/* Tablets y celulares grandes (hasta 700px) */
+@media (max-width: 700px) {
+    .productos {
+        flex-direction: column;
+        align-items: center;
+    }
+    .productos div {
+        max-width: 95vw;
+        width: 95vw;
+        margin: 1em auto;
+        padding: 0.8em;
+    }
+    .banner .opaco .contenedor_de_texto h2 {
+        font-size: 1.2rem;
+    }
+    .footer-redes {
+        flex-direction: column;
+        gap: 0.8em;
+        padding: 0.8em 0.5em;
+    }
+}
+
+/* Celulares (hasta 480px) */
+@media (max-width: 480px) {
+    body {
+        font-size: 0.85rem;
+    }
+    header {
+        flex-direction: column;
+        padding: 0.5em 0.2em;
+    }
+    nav.menu img.logo {
+        height: 2em;
+    }
+    nav.menu h1.Nexo {
+        font-size: 1rem;
+    }
+    .banner {
+        padding: 0.7em 0.2em;
+    }
+    .banner .opaco .contenedor_de_texto {
+        padding: 0.7em 0.2em;
+    }
+    .productos div {
+        max-width: 98vw;
+        width: 98vw;
+        padding: 0.5em;
+    }
+    .footer-links {
+        flex-direction: column;
+        gap: 0.7em;
+        margin: 0.7em auto;
+    }
+    .footer-links ul {
+        flex-direction: column;
+        gap: 0.5em;
+    }
+    .footer-redes {
+        padding: 0.5em 0.2em;
+        gap: 0.5em;
+    }
+    footer div.footer h2 {
+        font-size: 1.2rem;
+    }
+}
